@@ -9,6 +9,7 @@ import ScrollToTop from './components/ScrollToTop';
 import Home from './pages/Home';
 import PencilArts from './pages/PencilArts';
 import Piercing from './pages/Piercing';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 
 const AuthenticatedApp = () => {
@@ -51,6 +52,7 @@ function App() {
           <AuthenticatedApp />
         </Router>
         <Toaster />
+        <SpeedInsights />
       </QueryClientProvider>
     </AuthProvider>
   )
